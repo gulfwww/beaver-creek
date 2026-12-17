@@ -9,7 +9,7 @@
     "build:preview": "node scripts/build.mjs --base=/beaver-creek/ && pnpm run css",
     "start": "pnpm run build && serve dist",
     "deploy:preview": "pnpm run build:preview && gh-pages -d dist --nojekyll",
-    "deploy:live": "pnpm run build && gh-pages -d dist --nojekyll --cname YOUR-DOMAIN.com"
+    "deploy:live": "pnpm run build && gh-pages -d dist --nojekyll --cname beavercreekltd.com"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4",
