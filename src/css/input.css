@@ -1,0 +1,58 @@
+@import "tailwindcss" source("../");
+
+@font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("../fonts/source-serif.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+
+@theme {
+  --font-sans: "Archivo", Arial, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+
+  --color-forest: #0b2019;
+  --color-pine: #12352b;
+  --color-fern: #1d4a3c;
+  --color-leaf: #4f7316;
+  --color-lime: #b5ee45;
+  --color-signal: #f04a4a;
+  --color-ink: #16241e;
+  --color-moss: #52605a;
+  --color-mist: #cfddd4;
+  --color-dew: #eff4ee;
+  --color-rule: #cfd8d0;
+
+  --text-hero: clamp(2.5rem, calc(1.75rem + 2.9vw), 4.5rem);
+  --text-hero--line-height: 1.04;
+  --text-title: clamp(2rem, calc(1.6rem + 1.5vw), 2.875rem);
+  --text-title--line-height: 1.12;
+
+  --spacing-section: clamp(4rem, 7vw, 6.5rem);
+}
+
+/* One centred column for the whole site: it never grows past 78rem */
+@utility wrap { width: min(100% - 2.5rem, 78rem); margin-inline: auto; @media (min-width: 48rem) { width: min(100% - 5rem, 78rem); } }
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; } /* 5rem keeps headings clear of the sticky header */
+  :focus-visible { outline: 3px solid var(--color-lime); outline-offset: 4px; }
+  summary::-webkit-details-marker { display: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before, ::after { transition: none !important; } }
+}
+
+@utility display { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.025em; text-wrap: balance; }
+@utility btn {
+  display: inline-flex; align-items: center; gap: 0.625rem; min-height: 3.375rem; padding-inline: 1.75rem; border-radius: 0.5rem;
+  background: var(--color-lime); color: var(--color-forest); font-weight: 600;
+  &:hover { background: white; }
+}
+@utility btn-line {
+  display: inline-flex; align-items: center; min-height: 3.375rem; padding-inline: 1.75rem; border-radius: 0.5rem;
+  border: 1px solid rgb(255 255 255 / 0.45); font-weight: 600;
+  &:hover { border-color: var(--color-lime); color: var(--color-lime); }
+}
+
+@layer components {
+  .shade { background: linear-gradient(90deg, rgb(8 26 20 / 0.82), rgb(8 26 20 / 0.4) 58%, rgb(8 26 20 / 0.05)), linear-gradient(0deg, rgb(8 26 20 / 0.55), transparent 55%); }
+
+  .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: 1.25rem; cursor: pointer; list-style: none; }
+  .faq svg { flex: none; transition: rotate 0.25s; }
+  .faq[open] svg { rotate: 45deg; }
+}

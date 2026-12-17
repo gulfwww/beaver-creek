@@ -1,0 +1,20 @@
+{
+  "name": "beaver-creek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "css": "tailwindcss -i src/css/input.css -o dist/assets/css/style.css --minify",
+    "build": "node scripts/build.mjs --base=/ && pnpm run css",
+    "build:preview": "node scripts/build.mjs --base=/beaver-creek/ && pnpm run css",
+    "start": "pnpm run build && serve dist",
+    "deploy:preview": "pnpm run build:preview && gh-pages -d dist --nojekyll",
+    "deploy:live": "pnpm run build && gh-pages -d dist --nojekyll --cname YOUR-DOMAIN.com"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4",
+    "gh-pages": "^6",
+    "serve": "^14",
+    "tailwindcss": "^4"
+  }
+}
