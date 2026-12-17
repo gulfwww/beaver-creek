@@ -84,7 +84,7 @@ in `package.json`.
 
 1. Confirm the client owns the domain and that its mailbox works.
 2. If the domain changes, search `src/` for `beavercreekltd.com` and replace it everywhere.
-3. Replace `YOUR-DOMAIN.com` in the `deploy:live` script in `package.json`.
+3. Check that the domain after `--cname` in the `deploy:live` script in `package.json` is `beavercreekltd.com`.
 4. Set up DNS as described in `blueprint/project-plan.md`, section 8.
 5. Run `pnpm run deploy:live`.
 6. In Settings > Pages, turn on Enforce HTTPS.
