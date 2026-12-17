@@ -55,16 +55,16 @@ written in the HTML.
 
 ### Fixed content
 
-| Item | Value | Source |
-| --- | --- | --- |
-| Company name | Beaver Creek Properties Limited | Client PDF |
-| Incorporated | March 25, 2008 | Client PDF |
-| Jurisdiction | Samoa | Client PDF |
-| IBC number | 37032 | Client PDF |
-| Operating address | Office No. 1304, Level 13, Sheikh Rashid Tower, Dubai World Trade Centre, Dubai, UAE | Supplied for this build |
-| Phone | +971 50 517 4205 (`tel:+971505174205`) | Supplied for this build |
-| Email | info@beaver-creek.com | Temporary, see section 8 |
-| Sectors | Pharmaceutical, Property, Early-stage startups, Fintech | Supplied for this build |
+| Item              | Value                                                                                | Source                   |
+| ----------------- | ------------------------------------------------------------------------------------ | ------------------------ |
+| Company name      | Beaver Creek Properties Limited                                                      | Client PDF               |
+| Incorporated      | March 25, 2008                                                                       | Client PDF               |
+| Jurisdiction      | Samoa                                                                                | Client PDF               |
+| IBC number        | 37032                                                                                | Client PDF               |
+| Operating address | Office No. 1304, Level 13, Sheikh Rashid Tower, Dubai World Trade Centre, Dubai, UAE | Supplied for this build  |
+| Phone             | +971 56 112 2188 (`tel:+971561122188`)                                               | Supplied for this build  |
+| Email             | info@beavercreekltd.com                                                              | Temporary, see section 8 |
+| Sectors           | Pharmaceutical, Property, Early-stage startups, Fintech                              | Supplied for this build  |
 
 ### Draft content the client must approve
 
@@ -123,17 +123,17 @@ Match it. Do not redesign during the build.
 
 ### Colours
 
-| Name | Value | Use |
-| --- | --- | --- |
-| forest | `#0b2019` | Dark photo panels, text on lime |
-| pine | `#12352b` | Process panel, header button, icons |
-| fern | `#1d4a3c` | Logo shape behind the process panel |
-| leaf | `#4f7316` | Second line of the logo |
-| lime | `#b5ee45` | Main buttons and step numbers |
+| Name   | Value     | Use                                     |
+| ------ | --------- | --------------------------------------- |
+| forest | `#0b2019` | Dark photo panels, text on lime         |
+| pine   | `#12352b` | Process panel, header button, icons     |
+| fern   | `#1d4a3c` | Logo shape behind the process panel     |
+| leaf   | `#4f7316` | Second line of the logo                 |
+| lime   | `#b5ee45` | Main buttons and step numbers           |
 | signal | `#f04a4a` | Link underlines and question icons only |
-| ink | `#16241e` | Main text |
-| moss | `#52605a` | Secondary text |
-| dew | `#eff4ee` | Light section and card background |
+| ink    | `#16241e` | Main text                               |
+| moss   | `#52605a` | Secondary text                          |
+| dew    | `#eff4ee` | Light section and card background       |
 
 Never use lime or signal for text on a white background. The contrast is too low.
 
@@ -181,13 +181,13 @@ photos endorse the company.
   repository, set Settings > Pages to that branch, folder `/ (root)`.
 - **Environment variables, database, workers, health check:** none
 
-| Command | What it does |
-| --- | --- |
-| `pnpm start` | Builds and opens a local server |
-| `pnpm run build` | Builds for a custom domain, base path `/` |
-| `pnpm run build:preview` | Builds for `USERNAME.github.io/beaver-creek/` |
-| `pnpm run deploy:preview` | Builds and publishes the preview address |
-| `pnpm run deploy:live` | Builds and publishes the live domain |
+| Command                   | What it does                                  |
+| ------------------------- | --------------------------------------------- |
+| `pnpm start`              | Builds and opens a local server               |
+| `pnpm run build`          | Builds for a custom domain, base path `/`     |
+| `pnpm run build:preview`  | Builds for `USERNAME.github.io/beaver-creek/` |
+| `pnpm run deploy:preview` | Builds and publishes the preview address      |
+| `pnpm run deploy:live`    | Builds and publishes the live domain          |
 
 Do not name a script `deploy`. `pnpm deploy` is a built-in pnpm command and would run instead.
 
@@ -203,10 +203,10 @@ If the repository name changes, change it in `build:preview` too.
 
 ### Domain: decision needed
 
-`beaver-creek.com` is **not connected to this company**. On 17 December 2026 it
+`beavercreekltd.com` is **not connected to this company**. On 17 December 2026 it
 redirected to a domain reseller. Until the client buys it:
 
-- mail to `info@beaver-creek.com` will not reach the client
+- mail to `info@beavercreekltd.com` will not reach the client
 - the copyright line names a domain the client does not own
 
 The client must either buy it or choose another. Then update the email in both

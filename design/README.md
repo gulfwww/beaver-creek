@@ -16,4 +16,4 @@ Web-size copies, colour-graded to match the brand. For larger files, download th
 
 ## Before launch
 
-- Make sure the mailbox info@beaver-creek.com exists. It is used in both HTML files.
+- Make sure the mailbox info@beavercreekltd.com exists. It is used in both HTML files.
